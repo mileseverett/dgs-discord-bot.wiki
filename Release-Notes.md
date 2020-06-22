@@ -5,6 +5,7 @@ Initial release, with admin and vouch functions.
 ## V0.2 - beta
 ### New Functionality
 - Added !rejectallvouches, to clear out the entire buffer at once
+- Added !unvouch, to remove a vouch that has already passed the buffer
 
 ### Bug Fixes
 - Admin commands are now restricted to only "Admin" or "Reviewer" roles
