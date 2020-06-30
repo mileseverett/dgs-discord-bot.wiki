@@ -1,8 +1,9 @@
 # Release Notes
-## V0.0.2 - beta
+## V0.0.2 - 06/29/2020
 ### New Functionality
 - Added !rejectallvouches, to clear out the entire buffer at once
 - Added !unvouch, to remove a vouch that has already passed the buffer
+- Added !renamevouchee, to change the name stored for a vouchee
 
 ### Bug Fixes
 - Admin commands are now restricted to only "Admin" or "Reviewer" roles
