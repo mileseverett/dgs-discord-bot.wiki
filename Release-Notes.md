@@ -1,4 +1,9 @@
 # Release Notes
+
+## [V0.0.3](https://github.com/mileseverett/dgs-discord-bot/releases/tag/V0.0.3) - 07/01/2020
+### New Functionality
+- Added !vis, to temporarily replace runeinfo bot while it's down for the foreseeable future.
+
 ## [V0.0.2](https://github.com/mileseverett/dgs-discord-bot/releases/tag/V0.0.2) - 06/29/2020
 ### New Functionality
 - Added !rejectallvouches, to clear out the entire buffer at once
